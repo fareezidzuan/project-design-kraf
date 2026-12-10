@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 — 2026-12-10
+- New skill `design-library`: the front step of the flow. Asks which library the user has (an Eagle library on their Mac, save.design through their own connector, or uploaded reference images), checks read-only access, matches library folders to the project with the user's confirmation, filters by tags, ratings and annotations, picks 3 to 8 references (at most 8 images opened), extracts graphic, typography and motion principles rather than copies, and writes `docs/design/curated-style.md` with a source log. After approval it adds one pointer line to an existing `CLAUDE.md` or `AGENTS.md` (never creates them). Re-checks the path and folder mapping every run. References: curated style template, Eagle library layout, connector use.
+- `design-direction`: reads `docs/design/curated-style.md` first when it exists; suggests `design-library` when it is missing and the user keeps a library, and carries on without it
+- `typography` and `motion`: follow the curated style's typography and motion direction when present; the project's own type system and tokens win
+- `poster-style-loop`: takes its style from the curated style first; the interview is now the last resort, used only with no curated style, no brand values and no references
+- `ui-review`: checks the work against the curated style when it exists (Polish, or Major at most; never a Blocker)
+- `fintech-review`: unchanged
+- README: seven skills, suggested order with `design-library` first
+- Decision notes for `design-library` (docs/decisions/design-library.md) and 5 eval cases (evals/design-lib-01 to 05, docs/evals/design-library.md); not run yet
+
 ## 0.3.0 — 2026-12-10
 - New skill `poster-style-loop`: make posters, flyers and social graphics in your own style with an AI image tool. Reads the project's `DESIGN.md`; builds a poster style guide (from the brand, a short interview or three reference posters) and a checklist; generates a batch; checks every image against the checklist (exact text first); takes feedback by poster number; saves it as numbered rules read before the next batch; exports finals. The image tool is swappable (Codex CLI image generation is the documented example). References: interview, style template, checklist, feedback rules, generators and text strategy.
 - Decision notes for `poster-style-loop` (docs/decisions/poster-style-loop.md) and 5 eval cases (docs/evals/poster-style-loop.md); not run yet

@@ -10,7 +10,9 @@ The model is not trained. The agent reads three small files before every batch (
 ## 0. Load what already exists
 
 - **Brand and design decisions:** the project's `DESIGN.md` (or `.design/system.md`). Colours, fonts, logo rules and voice live there. **Read them, don't copy them**: the poster style file points to `DESIGN.md` and holds only poster-specific decisions.
+- **Curated style:** `docs/design/curated-style.md`, written by the `design-library` skill from the user's own reference library. If it exists, read it: it is the first source for the poster style (step 2). It holds principles and a source log, not images to copy.
 - **Poster files** in `posters/` at the project root (the repo root, or the project folder when there is no repo): `poster-style.md`, `verifier.md`, `feedback-rules.md`, `batch-01/`, `batch-02/` and so on. If the style, checklist and rules all exist, skip to step 4 and say so.
+- **No curated style yet?** If the user keeps a library of references (an Eagle library, save.design) or says they collect inspiration, offer to run `design-library` first, matched to the posters or social folder. If they decline or have no library, carry on.
 - **No brand yet?** Offer to build one first: `brand-style-profile` (project-workflow-skills) writes `DESIGN.md` from a Figma file, brand PDF, website or images; `design-direction` decides a direction for a new product. If the user declines, continue with steps 1 and 2 only; never invent brand values.
 - **No folder access:** give each file as a download and say where it belongs. Never claim a file was saved.
 
@@ -26,13 +28,14 @@ Ask only for what is missing, in one message:
 
 ## 2. Write the poster style guide
 
-Pick the route that fits what the user has, then save `posters/poster-style.md` using [references/style-template.md](references/style-template.md).
+Pick the route that fits what the user has, in the order of the table: use the first route that applies, and treat the interview as the **last resort**, only when there is no curated style, no brand values and no library to build one from. Then save `posters/poster-style.md` using [references/style-template.md](references/style-template.md).
 
 | Route | When | How |
 |---|---|---|
+| **From the curated style** | `docs/design/curated-style.md` exists | Take graphic and typography direction from it (layout, composition, colour relationships, type feel, density), with sources noted by id. Add what posters need and it lacks: hierarchy, text density, logo rules. Where it conflicts with `DESIGN.md`, the brand wins. |
 | **From the brand** | `DESIGN.md` has colour, type and shape | Pull values by reference; add only poster rules (layout, hierarchy, imagery, text density) |
-| **Interview** | No brand and no references | Ask the questions in [references/interview.md](references/interview.md), about ten, in one go. Offer a default where the user shrugs. |
 | **Three reference posters** | The user has posters they like | Use exactly three. Describe what they share in words: colours (measured where you can), layout, type feel, imagery, spacing. Describe the style; never describe a poster so closely that the output would reproduce it. |
+| **Interview** | No curated style, no brand and no references | Ask the questions in [references/interview.md](references/interview.md), about ten, in one go. Offer a default where the user shrugs. |
 
 Mark each value **Given**, **Measured** or **Estimated** so nobody mistakes a guess for a brand rule. Show a short summary (palette with hex, type, layout, five to ten rules, what the user dislikes) and **ask the user to confirm or correct before saving**.
 
