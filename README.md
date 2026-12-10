@@ -1,6 +1,6 @@
 # project-design-kraf
 
-Design craft for AI agents. Five skills that take UI from "works" to "well made":
+Design craft for AI agents. Six skills that take UI from "works" to "well made":
 
 | Skill | What it does |
 |---|---|
@@ -9,6 +9,7 @@ Design craft for AI agents. Five skills that take UI from "works" to "well made"
 | `motion` | Easing, durations, springs and loading states for CSS, Expo and SwiftUI |
 | `ui-review` | One scored review, findings ranked by severity |
 | `fintech-review` | Extra checks for screens that show or move money: balances, masking, step-up, transfers, receipts, and the project's own banking rules |
+| `poster-style-loop` | Posters and social graphics in your own style with an AI image tool: style guide, checklist, batch, verifier pass, feedback saved as rules |
 
 Pure Markdown: no scripts, hooks or installers.
 
@@ -18,8 +19,8 @@ Pure Markdown: no scripts, hooks or installers.
 
 | Download | Use it for |
 |---|---|
-| [All five skills (plugin)](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/project-design-kraf-plugin.zip) | Cowork, or any Claude app that installs plugins |
-| [design-direction](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/design-direction.zip) · [typography](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/typography.zip) · [motion](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/motion.zip) · [ui-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/ui-review.zip) · [fintech-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/fintech-review.zip) | Claude desktop or web app: upload one skill at a time |
+| [All six skills (plugin)](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/project-design-kraf-plugin.zip) | Cowork, or any Claude app that installs plugins |
+| [design-direction](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/design-direction.zip) · [typography](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/typography.zip) · [motion](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/motion.zip) · [ui-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/ui-review.zip) · [fintech-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/fintech-review.zip) · [poster-style-loop](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/poster-style-loop.zip) | Claude desktop or web app: upload one skill at a time |
 
 ### Claude desktop or web app (claude.ai)
 1. Download the skill ZIPs you want. Don't unzip them.
@@ -28,7 +29,7 @@ Pure Markdown: no scripts, hooks or installers.
 4. Try: "Review this screen" with a screenshot or Figma link.
 
 ### Claude Cowork
-1. Download the **All five skills (plugin)** ZIP.
+1. Download the **All six skills (plugin)** ZIP.
 2. In Cowork, open the plugins area, choose upload, and pick the ZIP.
 3. Give Claude access to your project folder so it can read `DESIGN.md`.
 
@@ -50,7 +51,7 @@ Menu names in the Claude apps change from time to time. If a step doesn't match 
 ### Updating
 Claude Code can auto-update from the marketplace. In the desktop and web app or Cowork, check [CHANGELOG.md](CHANGELOG.md), download the new ZIP, and upload it in place of the old one.
 
-Works well alongside [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills), whose `brand-style-profile` skill writes the `DESIGN.md` these skills read.
+Works well alongside [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills), whose `brand-style-profile` skill writes the `DESIGN.md` these skills read. `poster-style-loop` hands brand work to it rather than redoing it.
 
 ## No Git? No problem
 None of these skills need Git or code. Share a Figma link, screenshot or export and ask for a review; `ui-review` writes findings by screen and layer instead of file and line. To review changes, give the before and after.
@@ -60,6 +61,7 @@ Starter prompts:
 - "Here's the old and new version of our home page. Did the change make it worse?"
 - "We're designing a bakery website. Help me pick a visual direction."
 - "Is this type scale OK for a banking app?"
+- "Make 5 event posters in my style, check each one, and I'll give feedback by number."
 - "Should this button animate when tapped?"
 
 If a technical term comes up, the [plain-language glossary](https://github.com/fareezidzuan/project-workflow-skills/blob/main/skills/project-repo-setup/references/plain-language.md) explains Git terms with Figma comparisons.
@@ -74,7 +76,7 @@ Release ZIPs are built by `.github/workflows/release-zips.yml` when a GitHub rel
 
 ## Tests
 
-42 eval cases run with `claude plugin eval`. Latest results are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md).
+47 eval cases run with `claude plugin eval`. The latest results (the 42 cases that existed at 0.2.0) are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md); the 5 `poster-style-loop` cases have not been run yet.
 
 ## Credits
 

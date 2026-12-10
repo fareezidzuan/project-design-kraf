@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 — 2026-12-10
+- New skill `poster-style-loop`: make posters, flyers and social graphics in your own style with an AI image tool. Reads the project's `DESIGN.md`; builds a poster style guide (from the brand, a short interview or three reference posters) and a checklist; generates a batch; checks every image against the checklist (exact text first); takes feedback by poster number; saves it as numbered rules read before the next batch; exports finals. The image tool is swappable (Codex CLI image generation is the documented example). References: interview, style template, checklist, feedback rules, generators and text strategy.
+- Decision notes for `poster-style-loop` (docs/decisions/poster-style-loop.md) and 5 eval cases (docs/evals/poster-style-loop.md); not run yet
+- NOTICE: credit the public Threads post that described the loop idea
+
 ## 0.2.0 — 2026-11-03
 For designers with no GitHub experience.
 - README install steps for the Claude desktop and web app, Cowork and Claude Code; updating without Claude Code; "No Git? No problem" section with starter prompts

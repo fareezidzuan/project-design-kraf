@@ -19,6 +19,10 @@ project-design-kraf is licensed under Apache 2.0 (see LICENSE). It contains guid
 
 The Refactoring UI principles originate in the book *Refactoring UI* by Adam Wathan and Steve Schoger. We describe them in our own words; buy the book for the real thing.
 
+## Original skills
+
+`fintech-review` and `poster-style-loop` are original to this repo. The loop behind `poster-style-loop` (a style guide and checklist the agent reads, a verifier pass, feedback saved as rules, then the next batch) was described in a public Threads post by Mohamad Hamiddi ([@hamiddi_](https://www.threads.com/@hamiddi_/post/DgovOUdAoIA)). Only the idea is used; no text was copied.
+
 ## Changes
 
 All guidance has been rewritten, merged and reorganised. No source scripts, hooks or installers are included.
