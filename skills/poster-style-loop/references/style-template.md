@@ -6,7 +6,7 @@ Mark every value **Given** (user or brand file), **Measured** (sampled from an i
 
 ```md
 # Poster style: <project or brand>
-Version: v01 · Updated: <date> · Source: DESIGN.md | interview | 3 references
+Version: v01 · Updated: <date> · Source: curated-style.md | DESIGN.md | 3 references | interview
 
 ## Look
 feel: <three concrete words>

@@ -1,15 +1,18 @@
 # project-design-kraf
 
-Design craft for AI agents. Six skills that take UI from "works" to "well made":
+Design craft for AI agents. Seven skills that take UI from "works" to "well made":
 
 | Skill | What it does |
 |---|---|
+| `design-library` | Pulls inspiration from your own library (Eagle, save.design or uploaded images), matches it to the project and writes a curated style the other skills follow |
 | `design-direction` | Commits to a clear visual direction before any code |
 | `typography` | Type scale, line height, measure and font loading by role |
 | `motion` | Easing, durations, springs and loading states for CSS, Expo and SwiftUI |
 | `ui-review` | One scored review, findings ranked by severity |
 | `fintech-review` | Extra checks for screens that show or move money: balances, masking, step-up, transfers, receipts, and the project's own banking rules |
 | `poster-style-loop` | Posters and social graphics in your own style with an AI image tool: style guide, checklist, batch, verifier pass, feedback saved as rules |
+
+**Suggested order:** `design-library` first (if you keep a library of references), then `design-direction`, then `typography` and `motion` while you build, and `ui-review` before you ship. `poster-style-loop` starts from the same curated style for posters and social graphics. Each skill also works on its own, and nothing requires a library.
 
 Pure Markdown: no scripts, hooks or installers.
 
@@ -19,8 +22,8 @@ Pure Markdown: no scripts, hooks or installers.
 
 | Download | Use it for |
 |---|---|
-| [All six skills (plugin)](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/project-design-kraf-plugin.zip) | Cowork, or any Claude app that installs plugins |
-| [design-direction](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/design-direction.zip) · [typography](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/typography.zip) · [motion](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/motion.zip) · [ui-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/ui-review.zip) · [fintech-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/fintech-review.zip) · [poster-style-loop](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/poster-style-loop.zip) | Claude desktop or web app: upload one skill at a time |
+| [All seven skills (plugin)](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/project-design-kraf-plugin.zip) | Cowork, or any Claude app that installs plugins |
+| [design-library](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/design-library.zip) · [design-direction](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/design-direction.zip) · [typography](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/typography.zip) · [motion](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/motion.zip) · [ui-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/ui-review.zip) · [fintech-review](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/fintech-review.zip) · [poster-style-loop](https://github.com/fareezidzuan/project-design-kraf/releases/latest/download/poster-style-loop.zip) | Claude desktop or web app: upload one skill at a time |
 
 ### Claude desktop or web app (claude.ai)
 1. Download the skill ZIPs you want. Don't unzip them.
@@ -29,7 +32,7 @@ Pure Markdown: no scripts, hooks or installers.
 4. Try: "Review this screen" with a screenshot or Figma link.
 
 ### Claude Cowork
-1. Download the **All six skills (plugin)** ZIP.
+1. Download the **All seven skills (plugin)** ZIP.
 2. In Cowork, open the plugins area, choose upload, and pick the ZIP.
 3. Give Claude access to your project folder so it can read `DESIGN.md`.
 
@@ -59,6 +62,7 @@ None of these skills need Git or code. Share a Figma link, screenshot or export 
 Starter prompts:
 - "Review this checkout screen" (with a screenshot or Figma link)
 - "Here's the old and new version of our home page. Did the change make it worse?"
+- "Use my design library to find a style for this app, then write it down for the project." (the library can be an Eagle library on your Mac)
 - "We're designing a bakery website. Help me pick a visual direction."
 - "Is this type scale OK for a banking app?"
 - "Make 5 event posters in my style, check each one, and I'll give feedback by number."
@@ -68,7 +72,7 @@ If a technical term comes up, the [plain-language glossary](https://github.com/f
 
 ## Project config
 
-Put your own tokens and decisions in `DESIGN.md` (or `.design/system.md`) at your project root (the repo, or your project folder if you don't use Git) and every skill will use them. The format is in `skills/design-direction/references/system-template.md`. Keep client-specific rules in the client's own repo, not here.
+`design-library` writes what it learned from your references to `docs/design/curated-style.md`; the other skills read it too, and `DESIGN.md` wins where the two differ. Put your own tokens and decisions in `DESIGN.md` (or `.design/system.md`) at your project root (the repo, or your project folder if you don't use Git) and every skill will use them. The format is in `skills/design-direction/references/system-template.md`. Keep client-specific rules in the client's own repo, not here.
 
 ## For maintainers
 
@@ -76,7 +80,7 @@ Release ZIPs are built by `.github/workflows/release-zips.yml` when a GitHub rel
 
 ## Tests
 
-47 eval cases run with `claude plugin eval`. The latest results (the 42 cases that existed at 0.2.0) are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md); the 5 `poster-style-loop` cases have not been run yet.
+52 eval cases run with `claude plugin eval`. The latest results (the 42 cases that existed at 0.2.0) are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md); the 5 `poster-style-loop` cases and the 5 `design-library` cases have not been run yet.
 
 ## Credits
 

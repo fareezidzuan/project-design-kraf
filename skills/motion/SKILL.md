@@ -11,6 +11,8 @@ Good motion is mostly invisible. It confirms what the user did, explains where t
 
 If the project has `.design/system.md` (or `DESIGN.md`) with a **Motion** section, use those curves, durations and springs. Otherwise use the defaults in [references/tokens.md](references/tokens.md). Never invent values.
 
+If `docs/design/curated-style.md` exists (written by the `design-library` skill), follow its **Motion direction** for the character of the motion (snappy, soft, springy, still) and where it appears, and still apply the gate in step 1: a curated style never makes frequent actions animate. If that section says "Not derivable from stills", use the defaults.
+
 ## 1. Should it animate at all?
 
 | How often the user sees it | Decision |

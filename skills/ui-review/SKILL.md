@@ -18,6 +18,7 @@ One review, one report. Findings are backed by evidence, ranked by user impact, 
 
 - Stack, styling system, components, tokens, supported platforms and viewports.
 - What the project has already decided: `.design/system.md`, `DESIGN.md`, a design-system doc, `AGENTS.md`/`CLAUDE.md`, Storybook. Name what you found.
+- **A curated style:** if `docs/design/curated-style.md` exists (written by the `design-library` skill), read it and check the work against its Graphic, Typography and Motion direction and its Do and Don't lists (checklist area 7). A departure from it is **Polish**, or **Major** when it contradicts a Do or Don't and makes the screen look unlike the rest of the product. It is never a Blocker. Quote the line of the curated style the finding rests on. Without the file, skip this check and don't suggest the work is off-style.
 - **Documented choices settle taste.** A deliberate density, radius or voice you'd do differently is not a finding, unless it triggers a blocker (step 4).
 - Write fixes in the project's own idiom. Never ask it to switch stacks.
 

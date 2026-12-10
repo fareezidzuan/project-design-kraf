@@ -101,6 +101,7 @@ Use the `motion` skill's `references/review.md`.
 - Tabular figures in data; real typographic punctuation.
 - One icon set, one stroke weight; no emoji standing in for icons.
 - Values come from tokens, not one-off literals.
+- **Curated style** (only if `docs/design/curated-style.md` exists): layout, colour relationships, type feel and motion character follow its direction; no listed Don't is present; Dos that apply are visible. Cite the line you checked against. A brand file's values win over it.
 
 ## Platform and performance (web)
 

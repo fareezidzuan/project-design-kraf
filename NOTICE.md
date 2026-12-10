@@ -21,7 +21,7 @@ The Refactoring UI principles originate in the book *Refactoring UI* by Adam Wat
 
 ## Original skills
 
-`fintech-review` and `poster-style-loop` are original to this repo. The loop behind `poster-style-loop` (a style guide and checklist the agent reads, a verifier pass, feedback saved as rules, then the next batch) was described in a public Threads post by Mohamad Hamiddi ([@hamiddi_](https://www.threads.com/@hamiddi_/post/DgovOUdAoIA)). Only the idea is used; no text was copied.
+`fintech-review`, `poster-style-loop` and `design-library` are original to this repo. The loop behind `poster-style-loop` (a style guide and checklist the agent reads, a verifier pass, feedback saved as rules, then the next batch) was described in a public Threads post by Mohamad Hamiddi ([@hamiddi_](https://www.threads.com/@hamiddi_/post/DgovOUdAoIA)). Only the idea is used; no text was copied.
 
 ## Changes
 

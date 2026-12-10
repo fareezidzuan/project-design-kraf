@@ -1,7 +1,7 @@
 {
   "name": "project-design-kraf",
-  "version": "0.3.0",
-  "description": "Design craft for AI agents: visual direction, typography, motion, loading states, scored UI review, fintech checks and a poster style loop, for web, SwiftUI and Expo.",
+  "version": "0.4.0",
+  "description": "Design craft for AI agents: a curated style from your own design library, visual direction, typography, motion, loading states, scored UI review, fintech checks and a poster style loop, for web, SwiftUI and Expo.",
   "author": {
     "name": "Fareez"
   },
@@ -18,6 +18,8 @@
     "expo",
     "fintech",
     "poster",
-    "image-generation"
+    "image-generation",
+    "design-library",
+    "inspiration"
   ]
 }

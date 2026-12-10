@@ -11,6 +11,8 @@ Most interfaces are mostly text. Good typography is a small, consistent system a
 
 If the project has `.design/system.md` (or `DESIGN.md`) with a **Typography** section, use its families, roles and sizes. Otherwise start from [references/scale.md](references/scale.md).
 
+If `docs/design/curated-style.md` exists (written by the `design-library` skill), follow its **Typography direction** for feel, contrast, case and tracking wherever the project's own type system is silent; the project's type system wins where they differ. A curated style names a font only when the project already uses it.
+
 **Never propose a new typeface** unless the task is about changing type. Improve how the existing faces are used.
 
 ## 1. Define roles, not sizes
