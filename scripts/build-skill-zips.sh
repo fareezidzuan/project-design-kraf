@@ -3,7 +3,7 @@
 # who install by upload (Claude desktop and web apps, Cowork) instead of the
 # Claude Code plugin command.
 #   <skill>.zip                    upload as a skill (one folder, SKILL.md inside)
-#   project-design-kraf-plugin.zip upload as a plugin (all five skills)
+#   project-design-kraf-plugin.zip upload as a plugin (all six skills)
 # Every ZIP carries LICENSE, NOTICE.md and licenses/ (Apache 2.0 attribution).
 #
 # Usage: scripts/build-skill-zips.sh [out-dir]   (default: dist)

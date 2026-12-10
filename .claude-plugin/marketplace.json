@@ -3,12 +3,12 @@
   "owner": {
     "name": "Fareez"
   },
-  "description": "Design-craft skills for AI agents: direction, typography, motion, UI review and fintech checks.",
+  "description": "Design-craft skills for AI agents: direction, typography, motion, UI review, fintech checks and posters in your own style.",
   "plugins": [
     {
       "name": "project-design-kraf",
       "source": "./",
-      "description": "Design craft for AI agents: visual direction, typography, motion, loading states, scored UI review and fintech checks."
+      "description": "Design craft for AI agents: visual direction, typography, motion, loading states, scored UI review, fintech checks and a poster style loop."
     }
   ]
 }
