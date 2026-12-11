@@ -26,3 +26,15 @@ This skill is original to project-design-kraf. It is the front step of the flow:
 | An Eagle library is a `.library` folder with a root `metadata.json` holding the folder tree, and an `images` folder with one subfolder per item holding the original file and its own `metadata.json` (title, tags, source link, note, star rating, folder ids) | [Moving an Eagle Library: What Survives](https://www.theodorehq.com/muse/blog/posts/import-eagle-library); [Eagle support](https://en.eagle.cool/support/article/why-does-eagle-use-a-library-instead-of-an-actual-folder-to-store-data) |
 
 Not verified: the exact field names inside Eagle's `metadata.json` (the skill tells the agent to open one item first and use the names it finds), `.info` as the item subfolder suffix and `star` as the rating field (both from memory), how the Eagle library behaves when it sits in a cloud-synced folder with online-only files, and the tools a save.design connector exposes (the skill reads whatever the user's connector lists and never assumes names).
+
+## Facts checked (11 Dec 2026)
+
+| Claim in the skill | Result | Source |
+|---|---|---|
+| Item folders are `images/<ID>.info/` | Confirmed | [Eagle-Wrapper](https://github.com/NatLee/Eagle-Wrapper), [eagle-webui sample library](https://github.com/naamiru/eagle-webui/tree/main/docs/sample-library), [eagle-parse](https://github.com/power-eagle/eagle-parse) |
+| Item fields `name`, `ext`, `width`, `height`, `size`, `tags`, `folders`, `annotation`, `url`, `isDeleted` | Confirmed | [Eagle Plugin API: item](https://developer.eagle.cool/plugin-api/api/item), [Eagle Web API V2: item properties](https://developer.eagle.cool/web-api/api/item) |
+| `star` is the rating field, 0 to 5 | Confirmed; often absent when unrated | [Eagle Plugin API: item](https://developer.eagle.cool/plugin-api/api/item) (`star` Integer, rating `0 ~ 5`) |
+| Thumbnail `<name>_thumbnail.png` | Confirmed as the usual name; small images may have none | Sample libraries in [eagle-webui](https://github.com/naamiru/eagle-webui) and [eaglecool-fuse-filesystem](https://github.com/corkborg/eaglecool-fuse-filesystem) |
+| Root `tags.json` holds tags | Partly right: it holds `historyTags` and `starredTags`, is optional, and isn't needed | Sample library in [eaglecool-fuse-filesystem](https://github.com/corkborg/eaglecool-fuse-filesystem) |
+| Cloud-synced online-only files can't be read | Confirmed | [Eagle support: library missing with cloud sync tools](https://en.eagle.cool/support/article/eagle-prompted-library-is-missing-when-using-cloud-sync-tools) |
+| save.design is reached through the user's own connector | Confirmed: official remote MCP at `https://save.design/api/mcp`, OAuth sign-in, no API keys | [save.design MCP](https://save.design/mcp), [save.design llms.txt](https://save.design/llms.txt) |

@@ -26,6 +26,7 @@ Ask in one message. Offer three options and accept any of them:
 
 - **Never assume or invent a path.** Ask for it every run; don't reuse one from an old file or from memory without checking it still exists. Library paths move: drives get renamed, cloud-synced folders change, libraries get merged.
 - If the user has several libraries, pick one for this project and say which.
+- Say in the same message that the library is only read: "I'll only read this library. I won't move, rename, tag, rate or delete anything in it."
 
 ## 2. Check access
 
@@ -111,7 +112,7 @@ If the project's `CLAUDE.md` has `Explain: plain`, or the reader is a designer n
 ## Guardrails
 
 - **Inspiration, not copying.** The output is principles. Never reproduce a reference's layout, illustration, logo, character or text, and never name a living artist in an instruction to imitate them.
-- **Read-only.** Nothing in the library is written, moved, renamed, tagged, rated or deleted, by this skill or by any tool it uses.
+- **Read-only.** Nothing in the library is written, moved, renamed, tagged, rated or deleted, by this skill or by any tool it uses. If the user asks for any of that, decline, and offer to record the picks in the curated style or to list the items (for example duplicates) for the user to act on.
 - **Cap the images opened** at 8, and say how many were opened.
 - **Log the sources** by file name or id and folder, with the owner or licence if the library records it, or "unknown".
 - **No personal paths in committed output.** The curated style holds the library's name and folder names, never an absolute path or a user name from one. Library paths belong to the user's machine; if the project is public, say so before saving.
