@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1 — 2026-12-11
+- Added a repo-level `CLAUDE.md` with conventions for agents that maintain or add skills: layout, skill shape, how the skills connect, versioning, evals, decision logs, privacy and pull requests. Added `AGENTS.md`, a one-line pointer to `CLAUDE.md`, for agents that don't read `CLAUDE.md`
+- `design-library`: step 1 now says in the first message that the library is only read; the Read-only guardrail says to decline requests to write to the library and to offer to record the picks in the curated style or list items such as duplicates
+- `design-library`: Eagle reference updated with the field names confirmed for Eagle 4.0 (`star`, `palettes`, `<ID>.info`), online-only cloud files, password-protected folders and JSON parse errors; connector reference adds the official save.design MCP server, its published read tools, tools not to call, workspaces and call limits; decision notes record the facts checked on 11 Dec 2026
+
 ## 0.4.0 — 2026-12-10
 - New skill `design-library`: the front step of the flow. Asks which library the user has (an Eagle library on their Mac, save.design through their own connector, or uploaded reference images), checks read-only access, matches library folders to the project with the user's confirmation, filters by tags, ratings and annotations, picks 3 to 8 references (at most 8 images opened), extracts graphic, typography and motion principles rather than copies, and writes `docs/design/curated-style.md` with a source log. After approval it adds one pointer line to an existing `CLAUDE.md` or `AGENTS.md` (never creates them). Re-checks the path and folder mapping every run. References: curated style template, Eagle library layout, connector use.
 - `design-direction`: reads `docs/design/curated-style.md` first when it exists; suggests `design-library` when it is missing and the user keeps a library, and carries on without it
