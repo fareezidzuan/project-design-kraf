@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.2 — 2026-12-13
+- `design-library`: a Google Drive-hosted Eagle library has no folder-to-item index, so each item's `metadata.json` is read on its own or found by Drive search. Drive search can miss items; a full scan is claimed only when every item metadata file in scope was read. Read-only is unchanged, including for a remote library
+- `design-library`: a request that already names the library, the folder and the tag confirms steps 1 and 3. The pick list is still confirmed when it is narrow or needs adjustments. Step 7 (confirm before saving) and step 8 (the pointer line) stay explicit gates
+- `design-library`: tags match the literal string in Eagle `metadata.json`. A wrapper such as `{tag}` or `#tag` is stripped only when the literal string matches nothing, and the exact tag matched is reported; zero matches are asked about
+- `design-library`: a tag that returns near-duplicates from one gallery is described as good for sequence rhythm and narrow for range, and neighbouring items in the folder are offered before the pick list is locked. Untagged items from the same source URL in that folder are flagged
+- `design-library`: the cap stays 8 opened images. A longer sequence (such as a 9-slide carousel) stops at 8 until the user approves the extra slides, and the approved count is recorded. `.webp` and similar formats are inspected from a temporary PNG copy; the file inside the library is never modified
+- `design-library`: when the project is not a repo, the curated style (and an optional short `DESIGN.md` baseline) is saved in the folder the user names or in the workspace's design-files folder, such as `05-design-files/<goal>/`. The `CLAUDE.md` / `AGENTS.md` pointer stays optional when neither file exists
+
 ## 0.4.1 — 2026-12-11
 - Added a repo-level `CLAUDE.md` with conventions for agents that maintain or add skills: layout, skill shape, how the skills connect, versioning, evals, decision logs, privacy and pull requests. Added `AGENTS.md`, a one-line pointer to `CLAUDE.md`, for agents that don't read `CLAUDE.md`
 - `design-library`: step 1 now says in the first message that the library is only read; the Read-only guardrail says to decline requests to write to the library and to offer to record the picks in the curated style or list items such as duplicates

@@ -8,7 +8,7 @@ Guidance for AI agents working **on** this repository: maintaining the skills an
 - The skills are pure Markdown: no scripts, hooks or installers inside `skills/`.
 - Licence: Apache-2.0 (`LICENSE`). Guidance rewritten from other projects is credited in `NOTICE.md`, with the source licences in `licenses/`.
 - It pairs with [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills): `brand-style-profile` writes the `DESIGN.md` these skills read, and `project-repo-setup` creates `CLAUDE.md` and `AGENTS.md` in a user's project.
-- Current version: 0.4.1.
+- Current version: 0.4.2.
 
 ## Layout
 
@@ -46,7 +46,7 @@ The five older skills predate this rule and end differently: `design-direction` 
 
 ## How the skills connect
 
-- `design-library` is the only skill that searches a reference library. It writes `docs/design/curated-style.md`.
+- `design-library` is the only skill that searches a reference library. It writes `docs/design/curated-style.md`, or `curated-style.md` in the design-files folder the user names when the project is not a repo.
 - `design-direction`, `typography`, `motion`, `poster-style-loop` and `ui-review` read `docs/design/curated-style.md` when it exists. `fintech-review` does not.
 - `DESIGN.md` (or `.design/system.md`) holds the brand and the project's own decisions, and **wins over the curated style**. A project's own type system or motion tokens also win over curated direction and over skill defaults.
 - `design-direction` and `poster-style-loop` suggest running `design-library` when the curated style is missing and the user keeps a library, and carry on if the user declines.
@@ -78,7 +78,7 @@ The last two skill additions (0.3.0 and 0.4.0) touched these files:
   - **Minor bump** (for example 0.4.1 to 0.5.0) for a new skill.
   - **Patch bump** (for example 0.4.0 to 0.4.1) for fixes, updates and documentation changes.
 - Update the version in `plugin.json` and add a `## <version> — <date>` section at the top of `CHANGELOG.md` in the same change.
-- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1.
+- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2.
 - `CHANGELOG.md` lists changes per version, newest first, headed `## <version> — <date>`.
 - Only `v0.1.0` is tagged.
 
