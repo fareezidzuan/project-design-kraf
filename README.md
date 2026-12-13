@@ -62,7 +62,7 @@ None of these skills need Git or code. Share a Figma link, screenshot or export 
 Starter prompts:
 - "Review this checkout screen" (with a screenshot or Figma link)
 - "Here's the old and new version of our home page. Did the change make it worse?"
-- "Use my design library to find a style for this app, then write it down for the project." (the library can be an Eagle library on your Mac)
+- "Use my design library to find a style for this app, then write it down for the project." (the library can be an Eagle library on your Mac, or one hosted on Google Drive)
 - "We're designing a bakery website. Help me pick a visual direction."
 - "Is this type scale OK for a banking app?"
 - "Make 5 event posters in my style, check each one, and I'll give feedback by number."
@@ -72,7 +72,7 @@ If a technical term comes up, the [plain-language glossary](https://github.com/f
 
 ## Project config
 
-`design-library` writes what it learned from your references to `docs/design/curated-style.md`; the other skills read it too, and `DESIGN.md` wins where the two differ. Put your own tokens and decisions in `DESIGN.md` (or `.design/system.md`) at your project root (the repo, or your project folder if you don't use Git) and every skill will use them. The format is in `skills/design-direction/references/system-template.md`. Keep client-specific rules in the client's own repo, not here.
+`design-library` writes what it learned from your references to `docs/design/curated-style.md`; the other skills read it too, and `DESIGN.md` wins where the two differ. In a code repo that file lives under `docs/design/` at the repo root. When the project is not a repo (a design or social workspace, for example on Google Drive), it asks where to save, or uses the workspace's design-files folder, such as `05-design-files/<goal>/`, and can put a short `DESIGN.md` baseline beside it. Put your own tokens and decisions in `DESIGN.md` (or `.design/system.md`) at your project root (the repo, or your project folder if you don't use Git) and every skill will use them. The format is in `skills/design-direction/references/system-template.md`. Keep client-specific rules in the client's own repo, not here.
 
 ## For maintainers
 
