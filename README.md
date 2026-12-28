@@ -54,7 +54,10 @@ Or add the marketplace first, then install from it:
 Menu names in the Claude apps change from time to time. If a step doesn't match what you see, search the Claude help centre for "upload skill" or "install plugin".
 
 ### Updating
-Claude Code can auto-update from the marketplace. In the desktop and web app or Cowork, check [CHANGELOG.md](CHANGELOG.md), download the new ZIP, and upload it in place of the old one.
+Claude Code can auto-update from the marketplace. In the desktop and web app or Cowork, it depends on how you added the plugin:
+
+- **Added from GitHub:** it can update by itself. On the Plugins page, choose **Add → Add marketplace**, enter `fareezidzuan/project-design-kraf`, and add the plugin. Then turn on **Sync automatically** for that marketplace.
+- **Uploaded as a ZIP:** it doesn't update by itself. Check [CHANGELOG.md](CHANGELOG.md), download the new ZIP, and upload it in place of the old one.
 
 Works well alongside [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills), whose `brand-style-profile` skill writes the `DESIGN.md` these skills read. `poster-style-loop` hands brand work to it rather than redoing it.
 

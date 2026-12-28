@@ -8,7 +8,7 @@ Guidance for AI agents working **on** this repository: maintaining the skills an
 - The skills are pure Markdown: no scripts, hooks or installers inside `skills/`.
 - Licence: Apache-2.0 (`LICENSE`). Guidance rewritten from other projects is credited in `NOTICE.md`, with the source licences in `licenses/`.
 - It pairs with [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills): `brand-style-profile` writes the `DESIGN.md` these skills read, and `project-repo-setup` creates `CLAUDE.md` and `AGENTS.md` in a user's project.
-- Current version: 0.4.3.
+- Current version: 0.4.4.
 
 ## Layout
 
@@ -78,7 +78,7 @@ The last two skill additions (0.3.0 and 0.4.0) touched these files:
   - **Minor bump** (for example 0.4.1 to 0.5.0) for a new skill.
   - **Patch bump** (for example 0.4.0 to 0.4.1) for fixes, updates and documentation changes.
 - Update the version in `plugin.json` and add a `## <version> — <date>` section at the top of `CHANGELOG.md` in the same change.
-- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2, 0.4.3.
+- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2, 0.4.3, 0.4.4.
 - `CHANGELOG.md` lists changes per version, newest first, headed `## <version> — <date>`.
 - Tagged: `v0.1.0`, `v0.4.1`, `v0.4.2` and `v0.4.3`.
 
