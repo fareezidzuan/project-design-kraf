@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.4 — 2026-12-28
+- README: the "Updating" section now says that a plugin added from GitHub can also update by itself in the Claude app and Cowork, with "Sync automatically" turned on. Before, it only described ZIP uploads. No skill changed
+
 ## 0.4.3 — 2026-12-28
 - `ui-review`: opens the project's `DESIGN.md` or `.design/system.md` before it judges anything, even when the request names only one file, and says the file is missing only after looking. In a test project with a `DESIGN.md`, 1 of 5 reviews on Sonnet checked the brand before this change, and 8 of 8 after it
 - `ui-review`: treats a pasted diff as a change review, and opens its change-review guide before it judges, so each finding says whether the change caused it. With a pasted diff, 2 of 13 reviews opened the guide before this change, and 7 of 7 after it
