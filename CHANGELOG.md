@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.3 — 2026-12-28
+- `ui-review`: opens the project's `DESIGN.md` or `.design/system.md` before it judges anything, even when the request names only one file, and says the file is missing only after looking. In a test project with a `DESIGN.md`, 1 of 5 reviews on Sonnet checked the brand before this change, and 8 of 8 after it
+- `ui-review`: treats a pasted diff as a change review, and opens its change-review guide before it judges, so each finding says whether the change caused it. With a pasted diff, 2 of 13 reviews opened the guide before this change, and 7 of 7 after it
+- New eval case `rev-11-looks-for-design-file`, with a second grader that checks the session for the lookup. Decisions 11 and 12 record both rules
+- README: a "Supercharge it" line that links to project-workflow-skills and diagram-design
+
 ## 0.4.2 — 2026-12-13
 - `design-library`: a Google Drive-hosted Eagle library has no folder-to-item index, so each item's `metadata.json` is read on its own or found by Drive search. Drive search can miss items; a full scan is claimed only when every item metadata file in scope was read. Read-only is unchanged, including for a remote library
 - `design-library`: a request that already names the library, the folder and the tag confirms steps 1 and 3. The pick list is still confirmed when it is narrow or needs adjustments. Step 7 (confirm before saving) and step 8 (the pointer line) stay explicit gates
