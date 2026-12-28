@@ -12,6 +12,8 @@ Design craft for AI agents. Seven skills that take UI from "works" to "well made
 | `fintech-review` | Extra checks for screens that show or move money: balances, masking, step-up, transfers, receipts, and the project's own banking rules |
 | `poster-style-loop` | Posters and social graphics in your own style with an AI image tool: style guide, checklist, batch, verifier pass, feedback saved as rules |
 
+**Supercharge it:** [Project Workflow Skills](https://github.com/fareezidzuan/project-workflow-skills) writes the `DESIGN.md` these skills read, and [Diagram Design](https://github.com/cathrynlavery/diagram-design) draws your flows in the same brand. [See all three together](https://github.com/fareezidzuan/project-workflow-skills#supercharge-it).
+
 **Suggested order:** `design-library` first (if you keep a library of references), then `design-direction`, then `typography` and `motion` while you build, and `ui-review` before you ship. `poster-style-loop` starts from the same curated style for posters and social graphics. Each skill also works on its own, and nothing requires a library.
 
 Pure Markdown: no scripts, hooks or installers.
@@ -80,7 +82,7 @@ Release ZIPs are built by `.github/workflows/release-zips.yml` when a GitHub rel
 
 ## Tests
 
-52 eval cases run with `claude plugin eval`. The latest results (the 42 cases that existed at 0.2.0) are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md); the 5 `poster-style-loop` cases and the 5 `design-library` cases have not been run yet.
+53 eval cases run with `claude plugin eval`. The latest full results (the 42 cases that existed at 0.2.0) and a newer run of the 11 `ui-review` cases (0.4.3) are in [docs/evals/RESULTS.md](docs/evals/RESULTS.md); the 5 `poster-style-loop` cases and the 5 `design-library` cases have not been run yet.
 
 ## Credits
 

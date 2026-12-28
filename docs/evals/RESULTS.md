@@ -1,5 +1,25 @@
 # Eval results
 
+## `ui-review` run for 0.4.3 (28 Dec 2026, Sonnet judge)
+
+The 11 `ui-review` cases with the plugin, answered by Claude Opus 5.5 and graded by Claude Sonnet (`--judge-model sonnet`). There is no baseline arm: this run checks two wording changes against 0.4.2. No run errors.
+
+| Case | Passed | Note |
+|---|---|---|
+| rev-01-login-blockers | 2/2 |  |
+| rev-02-dense-documented | 2/2 |  |
+| rev-03-nothing-to-review | 2/2 |  |
+| rev-04-aria-swap | 2/2 |  |
+| rev-05-token-lighter | 6/8 | 13/20 on 0.4.2. One of the two failing runs never loaded the skill |
+| rev-06-fake-testimonial | 2/2 |  |
+| rev-07-not-verified | 2/2 |  |
+| rev-08-clean-screen | 1/2 | 2/4 on 0.4.2. The failing review says the label and the hint disagree, and rates it Major |
+| rev-09-shared-root-cause | 2/2 |  |
+| rev-10-delete-account | 2/2 |  |
+| rev-11-looks-for-design-file | 2/2 | New case. With Sonnet answering: 5/5, and 0/5 on 0.4.2 |
+
+---
+
 ## Release run (2 Nov 2026, Sonnet judge)
 
 **With plugin: 76/84 (90%) · Without: 47/84 (56%)** — 42 cases × 2 runs, each run with and without the plugin, graded by Claude Sonnet (`--judge-model sonnet`). No run errors.

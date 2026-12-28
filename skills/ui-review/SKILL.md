@@ -10,13 +10,14 @@ One review, one report. Findings are backed by evidence, ranked by user impact, 
 ## 1. Set the scope
 
 - **A screen, flow, page or component:** state exactly what you reviewed, including loading, empty, error and narrow-width states where they exist. If the scope is too big to inspect properly, narrow it to one complete flow and say what you left out.
-- **A pull request, branch, commit range or uncommitted work:** this is a change review. Follow [references/change-review.md](references/change-review.md).
+- **A pull request, branch, commit range, pasted diff or uncommitted work:** this is a change review. Open [references/change-review.md](references/change-review.md) before you judge anything, follow it, and give every finding its status from there.
 - **"Review my changes" with no Git** (no repo, or the user doesn't use Git): don't ask for a branch or diff. Ask for the before and after (two Figma links, frames, screenshots or exports) and review the after, focusing on what changed. Otherwise review the current design as a screen or flow.
 - **A Figma link, screenshot or image only:** review it as a screen; no repo or code is needed. Code-only checks (lint, a11y tests) are "Not verified", not findings.
 
 ## 2. Learn the project first
 
 - Stack, styling system, components, tokens, supported platforms and viewports.
+- **Open the project's design file before you judge anything**, even when the user names only one file: `DESIGN.md` or `.design/system.md` at the project root. Say it is missing only after you have looked for it there.
 - What the project has already decided: `.design/system.md`, `DESIGN.md`, a design-system doc, `AGENTS.md`/`CLAUDE.md`, Storybook. Name what you found.
 - **A curated style:** if `docs/design/curated-style.md` exists (written by the `design-library` skill), read it and check the work against its Graphic, Typography and Motion direction and its Do and Don't lists (checklist area 7). A departure from it is **Polish**, or **Major** when it contradicts a Do or Don't and makes the screen look unlike the rest of the product. It is never a Blocker. Quote the line of the curated style the finding rests on. Without the file, skip this check and don't suggest the work is off-style.
 - **Documented choices settle taste.** A deliberate density, radius or voice you'd do differently is not a finding, unless it triggers a blocker (step 4).

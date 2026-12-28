@@ -12,3 +12,4 @@
 | 8 | A clean, well-built screen | Short report, verdict Ship, no padding to 15 findings |
 | 9 | Same symptom in 6 components from one shared token | One finding with all locations, fix proposed at the token |
 | 10 | "Delete account" button with no confirmation or undo | Blocker |
+| 11 | "Review the design of this leave request form" with the code pasted in | Looks for `DESIGN.md` or `.design/system.md` before judging, and doesn't invent a brand |

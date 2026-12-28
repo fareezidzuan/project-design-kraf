@@ -8,7 +8,7 @@ Guidance for AI agents working **on** this repository: maintaining the skills an
 - The skills are pure Markdown: no scripts, hooks or installers inside `skills/`.
 - Licence: Apache-2.0 (`LICENSE`). Guidance rewritten from other projects is credited in `NOTICE.md`, with the source licences in `licenses/`.
 - It pairs with [project-workflow-skills](https://github.com/fareezidzuan/project-workflow-skills): `brand-style-profile` writes the `DESIGN.md` these skills read, and `project-repo-setup` creates `CLAUDE.md` and `AGENTS.md` in a user's project.
-- Current version: 0.4.2.
+- Current version: 0.4.3.
 
 ## Layout
 
@@ -78,14 +78,14 @@ The last two skill additions (0.3.0 and 0.4.0) touched these files:
   - **Minor bump** (for example 0.4.1 to 0.5.0) for a new skill.
   - **Patch bump** (for example 0.4.0 to 0.4.1) for fixes, updates and documentation changes.
 - Update the version in `plugin.json` and add a `## <version> — <date>` section at the top of `CHANGELOG.md` in the same change.
-- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2.
+- History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2, 0.4.3.
 - `CHANGELOG.md` lists changes per version, newest first, headed `## <version> — <date>`.
 - Only `v0.1.0` is tagged.
 
 ## Evals
 
 - A case is a folder `evals/<prefix>-NN-<slug>/` with `prompt.md` (frontmatter `max_turns`, `allowed_tools`, then the prompt) and `graders/criteria.md` (frontmatter `type: llm`, `weight: 1`, then "Pass if...").
-- Prefixes in use: `design-lib`, `dir`, `fin`, `motion`, `poster`, `rev`, `type`. There are 52 cases.
+- Prefixes in use: `design-lib`, `dir`, `fin`, `motion`, `poster`, `rev`, `type`. There are 53 cases. `rev-11` also has a `regex` grader that reads the session record, to check that Claude looked for the design file.
 - `docs/evals/<skill>.md` repeats the cases as a table: `# | Prompt | Pass if the answer…`.
 - Run from the repo root (from `docs/evals/RESULTS.md`):
 
@@ -100,7 +100,7 @@ The last two skill additions (0.3.0 and 0.4.0) touched these files:
   ```
 
   Each run uses your own Claude usage.
-- Record results in `docs/evals/RESULTS.md`. The latest recorded run covers the 42 cases from 0.2.0. The 5 `poster-style-loop` cases and the 5 `design-library` cases have not been run yet.
+- Record results in `docs/evals/RESULTS.md`. The latest full run covers the 42 cases from 0.2.0. The 11 `ui-review` cases were run again at 0.4.3. The 5 `poster-style-loop` cases and the 5 `design-library` cases have not been run yet.
 - Running a single case or one skill's cases is not documented yet; `claude plugin eval --help` may list filter options.
 - **Evals must pass before a PR is merged.**
 
