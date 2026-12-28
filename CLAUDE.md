@@ -80,7 +80,7 @@ The last two skill additions (0.3.0 and 0.4.0) touched these files:
 - Update the version in `plugin.json` and add a `## <version> — <date>` section at the top of `CHANGELOG.md` in the same change.
 - History: 0.1.0, 0.2.0, 0.3.0, 0.4.0, 0.4.1, 0.4.2, 0.4.3, 0.4.4, 0.4.5.
 - `CHANGELOG.md` lists changes per version, newest first, headed `## <version> — <date>`.
-- Tagged: `v0.1.0`, `v0.4.1`, `v0.4.2` and `v0.4.3`.
+- Tagged: `v0.1.0`, `v0.4.1`, `v0.4.2`, `v0.4.3` and `v0.4.5`.
 
 ## Evals
 
