@@ -31,7 +31,7 @@ Pure Markdown: no scripts, hooks or installers.
 1. Download the skill ZIPs you want. Don't unzip them.
 2. In Claude, open **Settings → Capabilities** and make sure code execution and file creation is on.
 3. Under **Skills**, choose **Upload skill** and pick one ZIP. Repeat for each skill.
-4. Try: "Review this screen" with a screenshot or Figma link.
+4. Try: "Use ui-review on this screen" with a screenshot or Figma link.
 
 ### Claude Cowork
 1. Download the **All seven skills (plugin)** ZIP.
@@ -65,7 +65,7 @@ Works well alongside [project-workflow-skills](https://github.com/fareezidzuan/p
 None of these skills need Git or code. Share a Figma link, screenshot or export and ask for a review; `ui-review` writes findings by screen and layer instead of file and line. To review changes, give the before and after.
 
 Starter prompts:
-- "Review this checkout screen" (with a screenshot or Figma link)
+- "Use ui-review on this checkout screen" (with a screenshot or Figma link)
 - "Here's the old and new version of our home page. Did the change make it worse?"
 - "Use my design library to find a style for this app, then write it down for the project." (the library can be an Eagle library on your Mac, or one hosted on Google Drive)
 - "We're designing a bakery website. Help me pick a visual direction."

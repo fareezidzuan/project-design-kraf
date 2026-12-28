@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.5 — 2026-12-28
+- README: the two review examples now name the skill, as in "Use ui-review on this screen". With many other skills installed, a request that doesn't name the skill can miss `ui-review`. No skill changed
+
 ## 0.4.4 — 2026-12-28
 - README: the "Updating" section now says that a plugin added from GitHub can also update by itself in the Claude app and Cowork, with "Sync automatically" turned on. Before, it only described ZIP uploads. No skill changed
 
