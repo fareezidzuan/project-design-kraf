@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Build one ZIP per skill, plus one plugin ZIP with every skill, for people
+# Build one ZIP per skill, plus one plugin ZIP with everything, for people
 # who install by upload (Claude desktop and web apps, Cowork) instead of the
 # Claude Code plugin command.
 #   <skill>.zip                    upload as a skill (one folder, SKILL.md inside)
-#   project-design-kraf-plugin.zip upload as a plugin (all six skills)
+#   project-design-kraf-plugin.zip upload as a plugin (every skill and agent)
 # Every ZIP carries LICENSE, NOTICE.md and licenses/ (Apache 2.0 attribution).
 #
 # Usage: scripts/build-skill-zips.sh [out-dir]   (default: dist)
@@ -17,7 +17,7 @@ bundle="project-design-kraf-plugin"
 stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
 rm -rf "$out"
-mkdir -p "$out" "$stage/$bundle/skills"
+mkdir -p "$out" "$stage/$bundle/skills" "$stage/$bundle/agents"
 
 add_legal() {
   cp "$root/LICENSE" "$root/NOTICE.md" "$1/"
@@ -36,6 +36,7 @@ for dir in "$root"/skills/*/; do
 done
 
 cp -R "$root/.claude-plugin" "$stage/$bundle/.claude-plugin"
+cp "$root"/agents/*.md "$stage/$bundle/agents/"
 cp "$root/README.md" "$stage/$bundle/"
 add_legal "$stage/$bundle"
 (cd "$stage/$bundle" && zip -qr "$out/$bundle.zip" .)

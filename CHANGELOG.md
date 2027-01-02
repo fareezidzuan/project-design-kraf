@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 2027-01-03
+- New agent `design-reviewer`, which checks a screen, flow, page or batch of posters that the same chat made. It hasn't seen the build, so it doesn't share the builder's assumptions. It can run the screen to open states, use the keyboard and enlarge the text, and it is told never to change the project
+- `ui-review`: when this chat made the work, it hands the review to a separate reviewer: the project's own, then `design-reviewer`, then any other subagent. It passes on the files, the design file and the user's own words, leaves out the builder's opinions, and checks each Blocker before it reports
+- `poster-style-loop`: the batch check can go to the same reviewer, which writes down every word on a poster before it reads the copy
+- Without subagents, both skills follow the same brief in the same chat, and `ui-review` says that the chat reviewed its own work
+- The plugin ZIP now includes `agents/`. Single-skill ZIPs carry the brief but not the agent
+- New eval case `rev-12-made-in-this-chat`. The 12 `ui-review` cases pass. Three of the 5 `poster-style-loop` cases, run for the first time, fail on 0.4.5 as well; docs/evals/RESULTS.md gives the reasons
+- Decisions 13 and 14 for `ui-review` and 10 for `poster-style-loop` record the rules
+
 ## 0.4.5 — 2026-12-28
 - README: the two review examples now name the skill, as in "Use ui-review on this screen". With many other skills installed, a request that doesn't name the skill can miss `ui-review`. No skill changed
 

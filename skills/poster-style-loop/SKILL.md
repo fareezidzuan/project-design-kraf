@@ -58,9 +58,9 @@ Turn the style guide into `posters/verifier.md`, using [references/checklist.md]
 
 ## 5. Verify before showing
 
-Open every image (look at it, don't judge from the prompt) and run `verifier.md` line by line. Then:
+**Who checks:** this chat wrote the prompts, so it tends to see what it asked for. If you can start a subagent, hand the batch to a separate reviewer: `design-reviewer` from this pack (`project-design-kraf:design-reviewer` in Claude Code), or any other. Give it the full path of [references/reviewer-brief.md](references/reviewer-brief.md), the paths of the images and of the file with the exact copy, and nothing about what you expect. When its table is back, open only the posters it failed, to confirm why. With no subagents, follow the brief in this chat: open every image (look at it, don't judge from the prompt) and run `verifier.md` line by line. Then:
 
-- **Fix what fails.** Regenerate the poster with the failure named in the prompt; at most two retries per poster. If it still fails, show it anyway and say which check failed.
+- **Fix what fails.** Regenerate the poster with the failure named in the prompt; at most two retries per poster. Check each new version the same way, sending the reviewer only the new files. If it still fails, show it anyway and say which check failed.
 - **Text first.** Read every word on the poster aloud against the exact copy, letter by letter. Image models can misspell, drop or distort text, especially small text, other languages and numbers.
 - **Measure, don't eyeball,** where you can (a colour sample, pixel size, margin). Say "looks like" when you couldn't measure.
 - **Say what you couldn't check:** print colour, legibility at real size, fonts you can only estimate. Those are "Not verified", never passes.

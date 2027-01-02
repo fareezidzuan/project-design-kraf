@@ -8,7 +8,7 @@
     {
       "name": "project-design-kraf",
       "source": "./",
-      "description": "Design craft for AI agents: curated style from your own design library, visual direction, typography, motion, loading states, scored UI review, fintech checks and a poster style loop."
+      "description": "Design craft for AI agents: curated style from your own design library, visual direction, typography, motion, loading states, scored UI review with a separate reviewer, fintech checks and a poster style loop."
     }
   ]
 }
