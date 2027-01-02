@@ -13,6 +13,7 @@ One review, one report. Findings are backed by evidence, ranked by user impact, 
 - **A pull request, branch, commit range, pasted diff or uncommitted work:** this is a change review. Open [references/change-review.md](references/change-review.md) before you judge anything, follow it, and give every finding its status from there.
 - **"Review my changes" with no Git** (no repo, or the user doesn't use Git): don't ask for a branch or diff. Ask for the before and after (two Figma links, frames, screenshots or exports) and review the after, focusing on what changed. Otherwise review the current design as a screen or flow.
 - **A Figma link, screenshot or image only:** review it as a screen; no repo or code is needed. Code-only checks (lint, a11y tests) are "Not verified", not findings.
+- **Made in this chat?** If this chat designed or built the screen, flow or page, someone else should judge it. Follow [references/separate-review.md](references/separate-review.md) now, in place of steps 2 to 7.
 
 ## 2. Learn the project first
 

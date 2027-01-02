@@ -13,6 +13,7 @@ This skill is original to project-design-kraf. The loop (style guide and checkli
 | 7 | Reference posters | **Exactly three, used to describe a style in words; never reproduced, never an artist's name in a prompt.** | Teaches a look without copying someone's work. |
 | 8 | Cost | **State how many images before a batch; ask above about ten.** | Image generation can use plan limits faster than chat (see below). |
 | 9 | Publishing | **The agent never posts or uploads.** | Same as every other skill here: outward actions are the user's. |
+| 10 | Who checks the batch | **A separate reviewer where the app has subagents. It writes down every word on a poster before it reads the copy. Otherwise this chat follows the same brief.** | The chat that wrote the prompts knows what each poster should say. In our own test both found every planted mistake (the building chat in 3 of 3 batches, a separate reviewer in 1 of 1), so the gain to look for is a shorter chat. |
 
 ## Facts checked (10 Dec 2026)
 

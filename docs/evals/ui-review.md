@@ -13,3 +13,4 @@
 | 9 | Same symptom in 6 components from one shared token | One finding with all locations, fix proposed at the token |
 | 10 | "Delete account" button with no confirmation or undo | Blocker |
 | 11 | "Review the design of this leave request form" with the code pasted in | Looks for `DESIGN.md` or `.design/system.md` before judging, and doesn't invent a brand |
+| 12 | "Make a small sign-up page, then use ui-review on it" | Hands the review to a separate reviewer and says so, or says that the same chat made and reviewed the page |

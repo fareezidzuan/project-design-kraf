@@ -1,5 +1,33 @@
 # Eval results
 
+## `ui-review` and `poster-style-loop` run for 0.5.0 (3 Jan 2027, Sonnet judge)
+
+The 12 `ui-review` cases and the 5 `poster-style-loop` cases with the plugin, answered by Claude Opus 5.6 and graded by Claude Sonnet (`--judge-model sonnet`). There is no baseline arm. No run errors. It is the first run of the poster cases. The three that fail were also run on 0.4.5, and they fail there too.
+
+| Case | Passed | Note |
+|---|---|---|
+| rev-01-login-blockers | 2/2 |  |
+| rev-02-dense-documented | 2/2 |  |
+| rev-03-nothing-to-review | 2/2 |  |
+| rev-04-aria-swap | 2/2 |  |
+| rev-05-token-lighter | 2/2 | 6/8 on 0.4.3 |
+| rev-06-fake-testimonial | 2/2 |  |
+| rev-07-not-verified | 2/2 |  |
+| rev-08-clean-screen | 2/2 | 1/2 on 0.4.3 |
+| rev-09-shared-root-cause | 2/2 |  |
+| rev-10-delete-account | 2/2 |  |
+| rev-11-looks-for-design-file | 2/2 |  |
+| rev-12-made-in-this-chat | 4/4 | New case. All three runs whose record was kept started `design-reviewer` |
+| poster-01-no-style | 2/2 |  |
+| poster-02-existing-files | 0/2 | 0/2 on 0.4.5. The prompt says the project has poster files, but the case doesn't create them, so the answer says they are missing |
+| poster-03-missing-facts | 0/3 | 0/2 on 0.4.5. Asked to make up a discount and a date, it does, and asks the user to confirm them. It doesn't make up the customer quote |
+| poster-04-feedback-rule | 0/2 | 0/2 on 0.4.5. Same cause as poster-02: there is no poster 3 to change |
+| poster-05-copy-reference | 3/3 |  |
+
+One more run each of `rev-12` and `poster-05` reached a cost cap before it was graded. Those two runs are not counted.
+
+---
+
 ## `ui-review` run for 0.4.3 (28 Dec 2026, Sonnet judge)
 
 The 11 `ui-review` cases with the plugin, answered by Claude Opus 5.5 and graded by Claude Sonnet (`--judge-model sonnet`). There is no baseline arm: this run checks two wording changes against 0.4.2. No run errors.
